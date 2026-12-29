@@ -1,0 +1,4 @@
+interface:
+  display_name: "复习通"
+  short_description: "按学习安排接着复习，按需查知识笔记，自己选先看总结还是先试题"
+  default_prompt: "请用 $fuxitong 帮我复习，已有安排就告诉我下一步，第一次学就建议我怎么开始。"

@@ -1,0 +1,33 @@
+# 本地审计记录
+/FORK_REPORT.md
+/SANITIZATION_REPORT.md
+*.UNREADABLE_FILES.txt
+
+# 本地配置和凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials.json
+service-account*.json
+.claude/settings*.json
+
+# 个人学习资料和打包副本
+学习安排.md
+知识笔记/
+练习明细/
+!/examples/学习安排.md
+!/examples/知识笔记/
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# 编辑器与系统临时文件
+.DS_Store
+Thumbs.db
+*.swp
